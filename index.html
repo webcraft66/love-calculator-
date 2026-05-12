@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="floating-hearts" id="floatingHearts"></div>
+        <div class="floating-roses" id="floatingRoses"></div>
+        <div class="sparkles" id="sparkles"></div>
+        <div class="magical-particles" id="magicalParticles"></div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="title-container">
+                <span class="title-icon">🌹</span>
+                <h1 class="title">Love Calculator</h1>
+                <span class="title-icon">💕</span>
+            </div>
+            <p class="subtitle">Find Your Love Percentage!</p>
+            <div class="hearts-row">
+                <span class="floating-heart">💖</span>
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💗</span>
+                <span class="floating-heart">💝</span>
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💖</span>
+            </div>
+        </header>
+
+        <!-- Calculator Section -->
+        <section class="calculator-section">
+            <div class="calculator-container">
+                <div class="calculator-icon">💘</div>
+                <h2 class="calculator-title">Enter Two Names</h2>
+                <div class="calculator-inputs">
+                    <div class="input-group">
+                        <input type="text" id="yourName" placeholder="Your Name" class="name-input">
+                        <span class="input-heart">💕</span>
+                    </div>
+                    <span class="plus-icon">+</span>
+                    <div class="input-group">
+                        <input type="text" id="crushName" placeholder="Crush's Name" class="name-input">
+                        <span class="input-heart">💖</span>
+                    </div>
+                </div>
+                <button class="calculate-btn" onclick="calculateLove()">Calculate Love 💖</button>
+                
+                <!-- Loading Animation -->
+                <div class="loading-container" id="loadingContainer" style="display: none;">
+                    <div class="loading-hearts">
+                        <span class="loading-heart">💖</span>
+                        <span class="loading-heart">💕</span>
+                        <span class="loading-heart">💗</span>
+                        <span class="loading-heart">💝</span>
+                        <span class="loading-heart">💖</span>
+                    </div>
+                    <p class="loading-text">Calculating love magic...</p>
+                </div>
+                
+                <!-- Result Display -->
+                <div class="result-display" id="resultDisplay" style="display: none;">
+                    <div class="result-circle">
+                        <div class="result-percentage" id="resultPercentage">0%</div>
+                    </div>
+                    <div class="result-label" id="resultLabel">Love Score</div>
+                    <div class="result-message" id="resultMessage">Perfect Match!</div>
+                    <div class="result-hearts">
+                        <span>💖</span><span>💕</span><span>💗</span><span>💝</span><span>💖</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Messages -->
+        <section class="messages-section">
+            <h2 class="section-title">💘 Love Messages</h2>
+            <div class="messages-container">
+                <div class="message-card">
+                    <span class="message-emoji">💑</span>
+                    <p>"Love is composed of a single soul inhabiting two bodies."</p>
+                </div>
+                <div class="message-card">
+                    <span class="message-emoji">🌹</span>
+                    <p>"Where there is love, there is life."</p>
+                </div>
+                <div class="message-card">
+                    <span class="message-emoji">💕</span>
+                    <p>"The best thing to hold onto in life is each other."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heart Gallery -->
+        <section class="gallery-section">
+            <h2 class="section-title">💖 Heart Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-heart" data-value="100">💖</div>
+                <div class="gallery-heart" data-value="95">💕</div>
+                <div class="gallery-heart" data-value="90">💗</div>
+                <div class="gallery-heart" data-value="85">💝</div>
+                <div class="gallery-heart" data-value="80">❤️</div>
+                <div class="gallery-heart" data-value="75">💘</div>
+                <div class="gallery-heart" data-value="70">💟</div>
+            </div>
+        </section>
+
+        <!-- Magic Ring -->
+        <section class="magic-section">
+            <div class="magic-circle">
+                <div class="magic-inner">
+                    <span class="magic-star">✨</span>
+                    <span class="magic-star">⭐</span>
+                    <span class="magic-star">🌟</span>
+                    <span class="magic-star">💫</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with 💕 by Mansi</p>
+            <div class="footer-hearts">
+                <span>💖</span><span>💕</span><span>💗</span><span>💝</span><span>💕</span><span>💖</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
